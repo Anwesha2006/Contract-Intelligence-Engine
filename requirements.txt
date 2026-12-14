@@ -1,3 +1,6 @@
 pymupdf
 python-dotenv
 pydantic
+sentence-transformers
+psycopg[binary]
+pgvector
